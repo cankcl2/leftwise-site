@@ -43,6 +43,7 @@
 
     <div class="summary">
       <p><strong>The short version:</strong> Leftwise does not collect any personal data. What you type into the app stays on your phone. There is no account, no server, no analytics, no advertising and no tracking. We, the people who make Leftwise, never see your bills.</p>
+      <p>The one exception is optional and off by default: if you turn on the <a href="#assistant">AI assistant</a> (Pro) and add your own Anthropic API key, the app sends your messages and a summary of your money to Anthropic to get answers. It goes from your phone straight to Anthropic, never through us.</p>
     </div>
 
     <h2 id="stored">What the app stores, and where</h2>
@@ -58,6 +59,9 @@
           <tr><td>Payments</td><td>When you marked a bill paid, the amount, and an optional confirmation note</td></tr>
           <tr><td>Paydays</td><td>A name, amount and schedule for your income</td></tr>
           <tr><td>Wallet</td><td>Only if you add it: what you have in cash or an account (a name and an amount you type), money you expect to come in, and extra money you earned. No account numbers, and nothing read from your bank.</td></tr>
+          <tr><td>Debts</td><td>Only if you add them: a name ("Visa", "Flexiti"), the balance, interest rate, minimum payment, any promotional rate and its end date, and extra payments you record. No card or account numbers.</td></tr>
+          <tr><td>Side work</td><td>Only if you add it: work you can pick up ("Uber"), about how much it makes in a day, when you can do it, a note about other paid jobs, and what you spend in a week</td></tr>
+          <tr><td>Assistant chats</td><td>Only if you use the AI assistant: your conversation with it, kept on your phone</td></tr>
           <tr><td>Settings</td><td>Reminder days and time, currency, week start, lock on or off</td></tr>
         </tbody>
       </table>
@@ -71,10 +75,21 @@
       <li><strong>Backup files and spreadsheet exports you share.</strong> When you tap <em>Save a backup file</em> or <em>Export to spreadsheet</em>, your phone's share sheet opens and you choose where the file goes (for example iCloud Drive, Google Drive, Files, or email). From there, that service's privacy policy applies. Leftwise only reads a backup file when you pick one to restore.</li>
     </ul>
 
+    <h2 id="assistant">The AI assistant (optional)</h2>
+    <p>Leftwise Pro includes a money coach powered by Claude, an AI model made by Anthropic. It is off until you do two things in <em>Settings → AI assistant</em>: add an API key from your own Anthropic account, and turn on <em>Send my money data to Anthropic for the assistant</em>.</p>
+    <ul>
+      <li><strong>What is sent.</strong> When you send the assistant a message, your phone sends Anthropic that message, the conversation so far, and a summary of your money in Leftwise: account names and balances, unpaid bills, paydays and money you expect, debts with their rates, your side work notes and the plan Leftwise worked out. If the evening heads-up is on, the app also sends that summary when you open it, so the assistant can word tonight's note.</li>
+      <li><strong>What is not sent.</strong> No name, email, phone number, contacts, location or bank login. Leftwise doesn't have them.</li>
+      <li><strong>Where it goes.</strong> Straight from your phone to Anthropic's API, using your key. It never passes through us, and we can't see it. Anthropic handles it under its <a href="https://www.anthropic.com/legal/commercial-terms">Commercial Terms</a> and <a href="https://www.anthropic.com/legal/privacy">Privacy Policy</a>; under those terms, Anthropic does not use API data to train its models by default.</li>
+      <li><strong>Your key.</strong> Stored in your phone's secure keychain. You pay Anthropic directly for what the assistant uses.</li>
+      <li><strong>Changes need your tap.</strong> The assistant can suggest recording money that came in, a payment, or a new balance, but nothing changes in Leftwise until you tap <em>Yes</em>.</li>
+      <li><strong>Turning it off.</strong> Switch it off or remove your key at any time. Nothing more is sent after that. Your chats stay on your phone until you delete the app.</li>
+    </ul>
+
     <h2 id="permissions">Permissions</h2>
     <p>Leftwise asks for, or declares, only what its features need:</p>
     <ul>
-      <li><strong>Notifications.</strong> To remind you before a bill is due, and, if you use the money plan, to tell you when you're short before a bill and to check your wallet once a week (you can turn these off in Settings). Reminders are scheduled on your device by the operating system; no push server is involved. On Android, Leftwise also re-creates its reminders after your phone restarts.</li>
+      <li><strong>Notifications.</strong> To remind you before a bill is due, the evening before a bill, and, if you use the money plan, to tell you when you're short before a bill and to check your wallet once a week (you can turn these off in Settings). Reminders are scheduled on your device by the operating system; no push server is involved. On Android, Leftwise also re-creates its reminders after your phone restarts.</li>
       <li><strong>Face ID, Touch ID or fingerprint</strong> (optional, Pro). If you turn on the app lock, your phone checks your face or fingerprint and tells Leftwise only whether it matched. Leftwise never receives biometric data.</li>
       <li><strong>App icon badge.</strong> The number of bills due today or overdue can show on Leftwise's icon. The count is worked out on your phone.</li>
       <li><strong>Vibration.</strong> A short tap of feedback when you mark a bill paid.</li>
@@ -93,6 +108,7 @@
       <li>No analytics or usage tracking, and no crash-reporting service.</li>
       <li>No advertising, no advertising identifiers, no tracking across other apps or websites.</li>
       <li>No account, sign-in or bank connection.</li>
+      <li>No sending your data anywhere, except to Anthropic when you turn on the AI assistant yourself.</li>
       <li>No selling or sharing of personal information, as defined by the California Consumer Privacy Act or any other law.</li>
     </ul>
 
